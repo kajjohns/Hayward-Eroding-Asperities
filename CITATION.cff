@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Hayward Fault Eroding-Asperity Model"
+version: 1.0.0
+license: BSD-3-Clause
+abstract: >-
+  MATLAB code for simulating decadal creep-rate evolution on the Hayward
+  Fault using an eroding-asperity model. The software defines a discretized
+  strike-slip fault, calculates coseismic slip, evolves locked asperity
+  boundaries, and computes interseismic creep rates and cumulative slip.
+authors:
+  - family-names: Johnson
+    given-names: "Kaj M."
+    email: kajjohns@indiana.edu
+    affiliation: "Indiana University, Department of Earth and Atmospheric Sciences"
+    orcid: "https://orcid.org/0000-0003-1511-5241"
+repository-code: "https://github.com/kajjohns/Hayward-Eroding-Asperities"
+keywords:
+  - Hayward Fault
+  - fault creep
+  - asperity erosion
+  - interseismic deformation
+  - earthquake cycle
+  - MATLAB

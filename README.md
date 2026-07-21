@@ -116,4 +116,9 @@ The HMMVP author requests citation of:
 > A. M. Bradley, “HMMVP: Software to Compute Matrix-Vector Products with an
 > H-Matrix,” 2012.
 
+## License
+
+The original Hayward Fault eroding-asperity model code is released under the
+BSD 3-Clause License. See `LICENSE`. Bundled third-party software and data remain
+subject to their respective terms; see `THIRD_PARTY_NOTICES.md`.
 
