@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1307844462.svg)](https://doi.org/10.5281/zenodo.21477115)
+
 # Hayward Fault Eroding-Asperity Model
 
 MATLAB code for the eroding-asperity simulations described in the submitted
