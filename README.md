@@ -52,6 +52,12 @@ does not accept regular Git objects larger than 100 MB, this file is intentional
 excluded by `.gitignore` and should be distributed as part of the associated
 Zenodo record. Place it in the repository root before running the model.
 
+SHA-256 checksum:
+
+```text
+86fad3156e43d75cbb249c25770fa8b8fd447f5ba3734a3cbb761d522e69cac1
+```
+
 Alternatively, edit `setup_fault_geometry.m` and set:
 
 ```matlab
@@ -121,4 +127,3 @@ The HMMVP author requests citation of:
 The original Hayward Fault eroding-asperity model code is released under the
 BSD 3-Clause License. See `LICENSE`. Bundled third-party software and data remain
 subject to their respective terms; see `THIRD_PARTY_NOTICES.md`.
-
