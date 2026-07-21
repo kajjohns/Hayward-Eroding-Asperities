@@ -1,0 +1,16 @@
+.DS_Store
+*.asv
+*.m~
+
+# Generated model output
+results/
+
+# H-matrix files are too large for standard GitHub storage. Distribute the
+# precomputed matrix through Zenodo or regenerate it locally.
+Hmat_*.dat
+Hmat_*.dat.tmp
+
+# MATLAB crash and profiler output
+matlab_crash_dump.*
+java.log.*
+profile_results/
